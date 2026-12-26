@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5565203122976307858
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5565203122976307856}
+  - component: {fileID: 5565203122976307857}
+  m_Layer: 0
+  m_Name: Resource Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5565203122976307856
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5565203122976307858}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5565203122976307857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5565203122976307858}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 299e48354521c524c86e37c4c7ae311c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hudPrefab: {fileID: 5013491437410716719, guid: 2562ff4bafb44b549b9bdc0de26ba288, type: 3}
+  nicknameCanvasPrefab: {fileID: 871018860311527020, guid: d1a6feee4f08fbb438b499a5f25259d3, type: 3}
+  kartDefinitions:
+  - {fileID: 11400000, guid: 23c8ed64a38d5124cb0388f6b7deca96, type: 2}
+  - {fileID: 11400000, guid: b93ea24a71abe01408a5b98e40380be6, type: 2}
+  - {fileID: 11400000, guid: 2b04fceee3af9b141a04106cfc3ed4c4, type: 2}
+  - {fileID: 11400000, guid: 0c94c08dd7cf84d6698017cc71be32b6, type: 2}
+  - {fileID: 11400000, guid: 5f916b799c4524c1b8256c824b3f1645, type: 2}
+  - {fileID: 11400000, guid: a646f62c0cd4c4c3e99edb482c75ea52, type: 2}
+  - {fileID: 11400000, guid: 6232ae992587540aba4ab8d491a0b58d, type: 2}
+  - {fileID: 11400000, guid: ecba97b0cb33f4eee85b0e49d18ddd0d, type: 2}
+  - {fileID: 11400000, guid: 775b2af2ddc1345cdaba898919a3761b, type: 2}
+  - {fileID: 11400000, guid: f6d7be82c9db842ba95141062f477351, type: 2}
+  - {fileID: 11400000, guid: 97490228fa92541b5a1363f5802f1cc1, type: 2}
+  - {fileID: 11400000, guid: c4cb902bbf2f04eaab26c84849630e32, type: 2}
+  - {fileID: 11400000, guid: c84a571117c87451f8185aee404f97ab, type: 2}
+  - {fileID: 11400000, guid: 291dd6ea01a024ea88ab31dcafbdc8e9, type: 2}
+  - {fileID: 11400000, guid: 22096ac0f461d449ebfde1b9bcaab84d, type: 2}
+  - {fileID: 11400000, guid: 248afd468a22c4d5086ac01119474fc1, type: 2}
+  - {fileID: 11400000, guid: 43e2acfa7896f45f99307f23ce8719fc, type: 2}
+  - {fileID: 11400000, guid: 224901bd53da949f9a5752b19f0dc618, type: 2}
+  - {fileID: 11400000, guid: 47dc619294ded4d3d8a0dc8ac225d2e4, type: 2}
+  - {fileID: 11400000, guid: 1a8b2aa8e607d4c4b820d20b18b4a091, type: 2}
+  nitroDefinitions: []
+  gameTypes:
+  - {fileID: 11400000, guid: ac80f9c869a2c466799c35a74e031a6c, type: 2}
+  - {fileID: 11400000, guid: 6ea96cec0cb2fbd46806fd453614e2cd, type: 2}
+  - {fileID: 11400000, guid: d8dc9c5c2af431a4886c85e36215bc6e, type: 2}
+  tracks:
+  - {fileID: 11400000, guid: e2e7036d9d3378a40abacf71ec90b788, type: 2}
+  - {fileID: 11400000, guid: 3156805d5ae531641bc7157f3bd03170, type: 2}
+  - {fileID: 11400000, guid: 8398bbce6ed22444faba60ba482b6359, type: 2}
+  - {fileID: 11400000, guid: 546ae917b354b4d0da0822fa59e9747d, type: 2}
+  - {fileID: 11400000, guid: a9d374555ddb1491ea6700348cdf45b5, type: 2}
+  powerups:
+  - {fileID: 11400000, guid: 042f5f48da212a643a84a9160e282400, type: 2}
+  - {fileID: 11400000, guid: cea68da0a33ae0b49bbb6b024711b47f, type: 2}
+  noPowerup: {fileID: 11400000, guid: 0ffc7bc2261cf5e418558bfb6011681a, type: 2}
+  tempThunder: {fileID: 11400000, guid: 957ea162d84014ce58075215881fcf29, type: 2}
