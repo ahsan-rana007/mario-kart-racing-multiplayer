@@ -6,7 +6,17 @@
     <title>Unity WebGL Player | Tokyoh ZOOM</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
-  </head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<style id="touch-demo-patch">
+html,body{margin:0;padding:0;height:100%;overflow:hidden;overscroll-behavior:none;background:#000;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#unity-container{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#unity-canvas{width:min(100vw,calc(100dvh * 960 / 540))!important;height:auto!important;aspect-ratio:960/540;display:block;touch-action:none}
+#unity-footer{display:none!important}
+#unity-loading-bar{position:absolute}
+</style>
+<script>document.addEventListener('touchmove',function(e){e.preventDefault()},{passive:false});
+document.addEventListener('gesturestart',function(e){e.preventDefault()});</script>
+</head>
   <body>
     <div id="unity-container" class="unity-desktop">
       <canvas id="unity-canvas" width=960 height=540 tabindex="-1"></canvas>
@@ -119,5 +129,14 @@
       document.body.appendChild(script);
 
     </script>
-  </body>
+  <button data-k="KeyA" data-c="65" style="position:fixed;bottom:4dvh;left:3vw;width:15vw;height:14dvh;font-size:5vw;border-radius:16px;border:2px solid #fff8;background:#0006;color:#fff;touch-action:none;z-index:99">◀</button><button data-k="KeyD" data-c="68" style="position:fixed;bottom:4dvh;left:20vw;width:15vw;height:14dvh;font-size:5vw;border-radius:16px;border:2px solid #fff8;background:#0006;color:#fff;touch-action:none;z-index:99">▶</button><button data-k="KeyW" data-c="87" style="position:fixed;bottom:4dvh;right:3vw;width:15vw;height:14dvh;font-size:5vw;border-radius:16px;border:2px solid #fff8;background:#0006;color:#fff;touch-action:none;z-index:99">▲ GAS</button><button data-k="KeyS" data-c="83" style="position:fixed;bottom:4dvh;right:20vw;width:15vw;height:14dvh;font-size:5vw;border-radius:16px;border:2px solid #fff8;background:#0006;color:#fff;touch-action:none;z-index:99">▼ BRK</button><button data-k="Space" data-c="32" style="position:fixed;bottom:4dvh;right:3vw;bottom:24dvh;width:15vw;height:14dvh;font-size:5vw;border-radius:16px;border:2px solid #fff8;background:#0006;color:#fff;touch-action:none;z-index:99">DRIFT</button><script>
+document.querySelectorAll('button[data-k]').forEach(function(b){
+  function send(type){var e=new KeyboardEvent(type,{key:(b.dataset.k.length==1?b.dataset.k:b.dataset.k.replace('Key','').toLowerCase()),code:b.dataset.k,bubbles:true});
+    Object.defineProperty(e,'keyCode',{get:function(){return +b.dataset.c}});
+    Object.defineProperty(e,'which',{get:function(){return +b.dataset.c}});
+    document.querySelector('#unity-canvas').dispatchEvent(e);window.dispatchEvent(e);document.dispatchEvent(e);}
+  b.addEventListener('pointerdown',function(e){e.preventDefault();send('keydown')});
+  ['pointerup','pointercancel','pointerleave'].forEach(function(t){b.addEventListener(t,function(){send('keyup');var c=document.querySelector('#unity-canvas');if(c)c.focus();})});
+});
+</script></body>
 </html>
